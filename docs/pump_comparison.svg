@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="375" viewBox="0 0 720 375" role="img" aria-labelledby="title desc">
+<title id="title">펌프 가상 실험 비교</title><desc id="desc">정상 소비전력 300.45 kW, 성능 저하와 성능 저하 및 유량계 오차 동반은 각각 375.56 kW. 계산 효율은 각각 68.0%, 54.4%, 68.0%.</desc>
+<rect width="720" height="375" rx="12" fill="#fff"/>
+<g font-family="sans-serif" fill="#182b3d">
+<text x="24" y="34" font-size="19" font-weight="bold">가상 펌프 운전조건 비교</text><text x="24" y="58" font-size="13" fill="#526478">동일 실제 유량 1,500 m³/h · 양정 50 m</text>
+<text x="24" y="88" font-size="15" font-weight="bold">소비전력 (kW)</text><text x="498" y="88" font-size="15" font-weight="bold">계산 효율 (%)</text>
+<g font-size="14">
+<text x="24" y="121">정상</text><rect x="185" y="105" width="270" height="24" rx="3" fill="#edf1f4"/><rect x="185" y="105" width="202.80" height="24" rx="3" fill="#387a87"/><text x="393" y="122" font-size="12">300.45</text><rect x="498" y="105" width="160" height="24" rx="3" fill="#edf1f4"/><rect x="498" y="105" width="108.8" height="24" rx="3" fill="#387a87"/><text x="611" y="122" font-size="12">68.0%</text>
+<text x="24" y="174">성능 저하</text><rect x="185" y="158" width="270" height="24" rx="3" fill="#edf1f4"/><rect x="185" y="158" width="253.50" height="24" rx="3" fill="#b6752c"/><text x="377" y="175" font-size="12" fill="#fff">375.56</text><rect x="498" y="158" width="160" height="24" rx="3" fill="#edf1f4"/><rect x="498" y="158" width="87.04" height="24" rx="3" fill="#b6752c"/><text x="590" y="175" font-size="12">54.4%</text>
+<text x="24" y="218">성능 저하 +</text><text x="24" y="235">유량계 오차</text><rect x="185" y="211" width="270" height="24" rx="3" fill="#edf1f4"/><rect x="185" y="211" width="253.50" height="24" rx="3" fill="#b6752c"/><text x="377" y="228" font-size="12" fill="#fff">375.56</text><rect x="498" y="211" width="160" height="24" rx="3" fill="#edf1f4"/><rect x="498" y="211" width="108.8" height="24" rx="3" fill="#387a87"/><text x="611" y="228" font-size="12">68.0%</text>
+</g><path d="M185 246H455 M498 246H658" stroke="#b3c0ca"/><g font-size="11" fill="#526478"><text x="185" y="263">0</text><text x="430" y="263">400</text><text x="498" y="263">0</text><text x="636" y="263">100</text></g>
+<rect x="24" y="286" width="672" height="64" rx="6" fill="#f0f3f6"/><text x="36" y="310" font-size="14" font-weight="bold">실제 전력은 증가했지만 유량계 오차로 효율은 정상처럼 보일 수 있음.</text><text x="36" y="334" font-size="12" fill="#526478">합성 시뮬레이터 출력 및 계산 예시이며, 현장 절감 실적이나 진단 성능이 아님.</text></g></svg>

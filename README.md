@@ -30,6 +30,8 @@
 
 ## 심사위원용 참고자료
 
+- **[시험 결과 한눈에 보기](docs/REVIEW_SUMMARY.md)** — 주요 시험 결과표, 가상 펌프 비교 그래프, 검증 한계
+
 - [대표 합성 사례 및 재현 결과](docs/DEMO_RESULT.md): 펌프 성능 저하가 계측오류로 가려지는 사례
 - [기술 구성](docs/ARCHITECTURE.md): 실제 구현 구조와 분석의 한계
 - [통합판 검증 보고](docs/VALIDATION.md): 시험 결과 및 미검증 항목
